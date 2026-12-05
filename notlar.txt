@@ -1,0 +1,5 @@
+1. git init: Bulunulan klasorde yeni bir yerel Git deposu baslatir.
+2. git status: Calisma dizinindeki ve staging alanindaki degisikliklerin durumunu gosterir.
+3. git add: Degisiklikleri bir sonraki commit icin hazirlik (staging) alanina ekler.
+4. git commit -m "mesaj": Hazirlik alanindaki degisiklikleri mesajla yerel depoya kaydeder.
+5. git push: Yerel depodaki commit'leri uzak GitHub deposuna gonderir.
