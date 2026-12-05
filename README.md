@@ -1,0 +1,1 @@
+Merhaba, ben Yaman. Kulüpçe hazırlandığımız Python eğitimine sağlam bir başlangıç yapabilmek için bu kampta Git ve GitHub iş akışlarını, versiyon kontrolünü ve ekip içi proje yönetimini öğrenmeyi hedefliyorum. Eğitim sürecinde öğrendiklerimi pratiğe dökerek takım çalışmalarına daha etkin katkı sağlamayı bekliyorum.
